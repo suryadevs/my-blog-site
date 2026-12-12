@@ -1,0 +1,24 @@
+baseURL = 'https://driftingthoughts.15082601.xyz/'
+locale = 'en-IN'
+title = 'my musings'
+theme = 'hugo-theme-stack'
+defaultContentLanguage = "en"
+
+[pagination]
+pagerSize = 5
+
+[permalinks]
+post = "/p/:slug/"
+page = "/:slug/"
+
+[markup.goldmark.renderer]
+hardWraps = true
+
+[imaging]
+resampleFilter = "Lanczos"
+
+[imaging.jpeg]
+quality = 80
+
+[imaging.webp]
+quality = 80

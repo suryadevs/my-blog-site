@@ -1,0 +1,7 @@
+[en]
+label = "English"
+title = "my musings"
+weight = 1
+
+[en.params.sidebar]
+subtitle = "figuring out life as I live it"
